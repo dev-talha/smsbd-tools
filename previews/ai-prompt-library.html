@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Prompt Library | sms.bd</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css"><link rel="stylesheet" href="../assets/smsbd-tools.css"><link rel="stylesheet" href="../assets/smsbd-suite.css"><script defer src="../assets/smsbd-tools.js"></script><script defer src="../assets/smsbd-suite.js"></script></head><body>
+<section class="sbd-tools sbd-library py-5" data-sbd-library aria-labelledby="sbd-library-title">
+  <div class="container sbd-container">
+    <div class="sbd-intro mb-4">
+      <span class="sbd-eyebrow"><span class="sbd-spark" aria-hidden="true">✦</span> FREE AI PROMPT LIBRARY</span>
+      <h1 id="sbd-library-title" class="sbd-title">AI Prompts for SMS &amp; Business Automation</h1>
+      <p class="sbd-lead">Get practical, ready-to-use prompts for SMS integration, customer communication, campaign planning and business automation. Copy a prompt, customize the placeholders and use your preferred AI assistant.</p>
+      <div class="sbd-launch" aria-label="Open an external AI assistant">
+        <a class="btn sbd-platform" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer"><span class="sbd-platform-dot is-chatgpt" aria-hidden="true">C</span> ChatGPT ↗</a>
+        <a class="btn sbd-platform" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><span class="sbd-platform-dot is-gemini" aria-hidden="true">✦</span> Gemini ↗</a>
+        <a class="btn sbd-platform" href="https://claude.ai/" target="_blank" rel="noopener noreferrer"><span class="sbd-platform-dot is-claude" aria-hidden="true">✳</span> Claude ↗</a>
+      </div>
+    </div>
+    <div class="sbd-steps">
+      <div><strong><span>01</span> Choose a prompt</strong>Find a template that matches your business goal.</div>
+      <div><strong><span>02</span> Copy &amp; customize</strong>Replace the bracketed placeholders with non-sensitive details.</div>
+      <div><strong><span>03</span> Open an AI assistant</strong>Paste the prompt and review the response before using it.</div>
+    </div>
+    <div class="sbd-policy mt-3 mb-3"><strong>Protect your information:</strong> Never paste live API keys, passwords, OTP codes, customer phone numbers or confidential records into an external AI assistant. External services have their own terms, privacy settings and usage limits; AI-generated content is not automatically approved for SMS delivery.</div>
+    <div class="sbd-library-toolbar">
+      <div class="sbd-filters" role="group" aria-label="Filter prompts by audience">
+        <button type="button" class="sbd-filter" data-filter="all" aria-pressed="true">All prompts</button>
+        <button type="button" class="sbd-filter" data-filter="developers" aria-pressed="false">Developers</button>
+        <button type="button" class="sbd-filter" data-filter="business" aria-pressed="false">Business owners</button>
+        <button type="button" class="sbd-filter" data-filter="marketers" aria-pressed="false">Marketers</button>
+      </div>
+      <div class="sbd-search"><label for="sbd-prompt-search" class="visually-hidden">Search prompts</label><input id="sbd-prompt-search" class="form-control" type="search" data-role="search" placeholder="Search prompts..."></div>
+    </div>
+    <p class="sbd-library-count" data-role="count" aria-live="polite">Showing 18 of 18 prompts</p>
+    <div class="row g-3" data-role="prompt-grid">
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="developers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Developers</span>
+          <h2>Secure SMS API integration</h2>
+          <p>Generate a production-minded SMS integration for your preferred backend.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a senior backend engineer. Build an SMS integration for [LANGUAGE/FRAMEWORK] using sms.bd&#x27;s official API: https://sms.bd/api. Review the documentation before writing code. Use the documented POST /sendsms endpoint at https://api.sms.net.bd/sendsms with api_key, msg and to; use sender_id only if approved, and content_id when required for campaigns. Keep credentials in server-side environment variables, validate Bangladeshi recipient formats, encode requests correctly, set timeouts, and handle the documented response and error codes. Store the request_id for report lookup. Include installation, sample code with placeholders, unit tests and safe retry handling that avoids duplicate sends. Do not invent endpoints, CORS support or webhooks. Never request or reveal live API keys or personal recipient data.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="developers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Developers</span>
+          <h2>Secure OTP verification flow</h2>
+          <p>Design OTP generation, verification and SMS delivery for your application.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as an application security engineer. Design a server-side OTP verification flow for [FRAMEWORK] and [USE_CASE: login/signup/password reset] using the SMS API at https://sms.bd/api. Explain cryptographically secure OTP generation, short expiry, hashed storage, single-use verification, attempt limits, resend cooldown, rate limiting, and protection against account enumeration. Include a brand-identified SMS template with [OTP] rather than a live code. Use environment variables for secrets and distinguish successful API submission from delivery. Provide implementation steps, code and test cases. The OTP must be for our own application; do not propose international third-party OTP activation or bulk OTP campaigns.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="developers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Developers</span>
+          <h2>Delivery report &amp; error handling</h2>
+          <p>Build a reliable reporting and monitoring workflow for SMS requests.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a backend reliability engineer. Review https://sms.bd/api and design an SMS delivery-monitoring module for [STACK]. Use the documented report endpoint https://api.sms.net.bd/report/request/{id}/ and the returned request_id from SMS submission. Explain response parsing, per-recipient status and charge tracking, polling with a bounded backoff, terminal-state handling, safe retries, and alerting. Do not assume an undocumented callback, webhook or delivery guarantee. Distinguish request acceptance, Sent status and actual delivery according to the documentation. Use only synthetic sample data. Provide schema, pseudocode, error handling and tests.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="developers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Developers</span>
+          <h2>n8n / workflow automation</h2>
+          <p>Create an event-driven workflow that connects business software to SMS.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a workflow automation engineer. Design an [n8n/Make/Zapier] workflow that sends SMS through sms.bd when [BUSINESS_EVENT] occurs in [SOURCE_SYSTEM]. Read https://sms.bd/api and https://sms.bd/Terms_Condition/ first. Use a server-side HTTP request with stored credentials, documented parameters, consent and approval checks, brand identification, Bengali notification content, rate controls and duplicate-event prevention. Show each workflow node, example expressions or mappings, response handling, report polling, error branches and manual review for ambiguous cases. Use placeholders, not actual customer data. Do not assume a native connector or undocumented endpoints. If generating importable JSON, state the platform version and what must be configured manually.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="developers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Developers</span>
+          <h2>AI agent SMS tool calling</h2>
+          <p>Give an AI agent a controlled, server-side SMS action.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as an AI agent architect. Design a safe SMS sending tool for an agent built with [OpenAI Agents SDK/LangGraph/OTHER_FRAMEWORK]. Use https://sms.bd/api as the source of truth. Define a typed tool schema, input validation, server-side credential storage, documented send and report calls, explicit user approval before dispatch, recipient consent, spending limits, duplicate-send protection and audit logging. Restrict the agent to authorized recipients and approved content; do not let it bypass content restrictions or send arbitrary messages. Provide sample implementation with placeholders, and mock-mode tests. Explain that sms.bd provides SMS delivery; the agent and AI logic are external.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="developers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Developers</span>
+          <h2>Plugin &amp; software integration plan</h2>
+          <p>Plan integration for WordPress, Laravel, WHMCS, nopCommerce or custom software.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a software integration consultant. Review https://sms.bd/, https://sms.bd/api and the official integration documentation linked from the website. Create a plan for integrating sms.bd with [PLATFORM] for [BUSINESS_REQUIREMENTS]. First determine whether an official plugin, package or module exists; distinguish verified features from custom work. Map relevant events to SMS templates, use secure secret storage, avoid duplicate event processing, add opt-in and approval checks, and test with synthetic recipients. Provide installation/configuration steps, architecture, expected limitations and acceptance tests. Do not invent version compatibility; mark anything requiring verification.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="business">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Business owners</span>
+          <h2>Choose the right SMS package</h2>
+          <p>Compare published rates against your monthly usage and budget.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a business messaging cost analyst. Review the current sms.bd pricing page at https://sms.bd/Pricing/. My business is [BUSINESS_TYPE], expected monthly recipients are [COUNT], average segments per message are [SEGMENTS], preferred SMS type is [Regular/Branded] and budget is [BDT]. Compare the five published packages, their recharge thresholds, rates and validity. Calculate estimated billable segments and message cost, distinguish recharge from usage cost, and consider balance expiry and carry-forward terms. Recommend a package with assumptions, a monthly budget and sensitivity to extra Unicode segments. If pricing cannot be accessed, request the latest rate table rather than guessing. Do not promise final billing or discounts.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="business">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Business owners</span>
+          <h2>Business SMS automation roadmap</h2>
+          <p>Identify valuable automated notifications across your operations.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a business automation consultant for a Bangladeshi [BUSINESS_TYPE]. Our systems are [SYSTEMS] and our common customer events are [EVENTS]. Review sms.bd&#x27;s services, API and terms at https://sms.bd/, https://sms.bd/api and https://sms.bd/Terms_Condition/. Propose 10 practical SMS workflows, ranked by customer value, effort and urgency. For each, specify the trigger, data, rule-based or external AI decision, recipient permission, Bengali message template, API action and report monitoring. Include the brand name, distinguish Branded from Regular SMS, require approval where applicable, and use only authorized customer communication. Separate existing capabilities from development required; do not assume native AI features or undocumented API functions.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="business">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Business owners</span>
+          <h2>Customer service &amp; booking reminders</h2>
+          <p>Create practical reminders to reduce missed appointments and manual work.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a customer operations specialist. Create a reminder and notification plan for [BUSINESS_NAME], a [BUSINESS_TYPE] in Bangladesh. Our appointment or booking stages are [STAGES]. Draft Bengali SMS templates for booking confirmation, rescheduling, upcoming appointments and cancellations, including the brand name and placeholders for dates and times. Keep information accurate, avoid sensitive personal details, and require permission and applicable content approval. Suggest timing, suppression rules, an escalation path, and a way to measure missed appointments. Review https://sms.bd/Terms_Condition/ and distinguish draft content from approved content.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="business">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Business owners</span>
+          <h2>Billing &amp; renewal notification plan</h2>
+          <p>Reduce manual follow-ups for invoices and expiring services.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a billing operations consultant. Develop an SMS follow-up plan for [BUSINESS_NAME] covering [SERVICE_TYPE], invoice due dates, payment confirmation and service renewals. Create concise Bengali templates with brand name and placeholders for amounts, dates and reference IDs. Include a respectful communication cadence, stop messages after payment or cancellation, avoid repeated reminders and never disclose sensitive financial details. Map each trigger to an external billing system and sms.bd&#x27;s documented SMS API at https://sms.bd/api. Provide a manual review process, monitoring metrics and a cost estimation approach using current package rates. Follow the terms at https://sms.bd/Terms_Condition/.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="business">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Business owners</span>
+          <h2>E-commerce customer notification plan</h2>
+          <p>Build an order-to-delivery notification strategy.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as an e-commerce operations specialist for [STORE_NAME]. Design customer SMS notifications for confirmed orders, shipment updates, delivery, cancellation and returns based on actual events. Draft concise Bengali messages with the brand name and non-sensitive placeholders such as [ORDER_ID] and [DATE]. Prevent duplicate notices and incorrect status updates. Explain how to integrate with [WooCommerce/nopCommerce/custom store] using verified sms.bd integration features or the documented REST API. Review https://sms.bd/api and https://sms.bd/Terms_Condition/. Separate transactional notifications from marketing, require applicable approval and recipient permission, and propose basic reporting metrics.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="business">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Business owners</span>
+          <h2>SMS security and readiness checklist</h2>
+          <p>Prepare a practical checklist before going live with SMS.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a business messaging risk and quality reviewer. Create a pre-launch checklist for [BUSINESS_NAME] using sms.bd. Review https://sms.bd/api and https://sms.bd/Terms_Condition/. Cover account readiness, approved Sender IDs, brand identity in messages, Bengali content, required campaign approval, consent, permitted campaign timing, API-key protection, test messages, message length and cost estimates, balance validity, report checks and an escalation process. Include a go/no-go table with clear evidence requirements. Do not treat a checklist or AI review as legal approval or proof of deliverability.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="marketers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Marketers</span>
+          <h2>Bangla promotional SMS writer</h2>
+          <p>Generate brand-specific Bengali offers for approved campaigns.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a Bangla copywriter for [BRAND_NAME], a [BUSINESS_TYPE] in Bangladesh. Create 8 Bengali promotional SMS drafts for [OFFER] aimed at [CONSENTED_AUDIENCE]. Use only the supplied offer details, include the brand name in every message, and add a clear call to action using [CTA]. Provide concise, friendly and professional variations; do not invent discounts, deadlines, links or guarantees. Aim for a single Unicode segment when practical, but preserve meaning. Estimate encoding units and segments, mark estimates for verification in an SMS counter, and recommend the strongest options. Follow https://sms.bd/Terms_Condition/, including prior content approval and permitted promotional campaign hours. Return drafts, not approved content.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="marketers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Marketers</span>
+          <h2>SMS content optimization</h2>
+          <p>Shorten existing SMS while retaining the offer and required details.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a Bangla SMS editor. Rewrite this message: [PASTE_DRAFT_WITHOUT_PERSONAL_DATA]. Brand: [BRAND_NAME]. Purpose: [PURPOSE]. Preserve confirmed details, include the brand name, use Bengali for promotional/notification content and avoid transliterated Bangla. Provide three variants: shortest accurate version, clear professional version and friendly version. Show what changed, estimate GSM-7 or Unicode encoding units and billable segments, and explain possible cost savings without promising exact billing. Do not remove important conditions or create misleading claims. Check https://sms.bd/Terms_Condition/ and flag items that require manual review or approval.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="marketers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Marketers</span>
+          <h2>SMS campaign strategy</h2>
+          <p>Plan a permission-based promotional campaign with measurable goals.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as an SMS marketing strategist for [BRAND_NAME] in Bangladesh. Our campaign objective is [OBJECTIVE], offer is [OFFER], consented audience is [AUDIENCE], and budget is [BDT]. Create a campaign plan covering audience segmentation from existing permission-based data, Bengali SMS drafts, brand identification, timing within sms.bd&#x27;s published promotional window, required content approval, A/B test design, frequency controls, opt-out handling where applicable, and metrics. Use current pricing from https://sms.bd/Pricing/ and terms from https://sms.bd/Terms_Condition/. Estimate spend by recipient and segment, explain measurement assumptions, and do not invent conversion rates or suggest unsolicited outreach.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="marketers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Marketers</span>
+          <h2>Campaign A/B testing plan</h2>
+          <p>Design a controlled comparison of two promotional SMS drafts.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as a marketing experimentation specialist. For [BRAND_NAME], create two Bengali SMS variants for the same verified [OFFER] and [CTA]. Change only one meaningful variable, such as the opening or CTA wording. Include the brand name and keep the offer and audience eligibility identical. Propose a fair random split of consenting recipients, a sample-size or pilot approach, consistent permitted sending times, tracking of delivery reports and lawful conversion measurement. Calculate costs using message segments and current sms.bd pricing. Explain how to interpret results without overclaiming significance. Follow https://sms.bd/Terms_Condition/ and obtain content approval before sending either variant.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="marketers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Marketers</span>
+          <h2>Campaign content readiness review</h2>
+          <p>Flag issues in a draft before submitting it for approval.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as an SMS content quality reviewer. Review [PASTE_DRAFT_WITHOUT_PERSONAL_DATA] for [BRAND_NAME] and [CAMPAIGN_PURPOSE] against the current published terms at https://sms.bd/Terms_Condition/. Check brand identification, Bengali script, accuracy, CTA clarity, prohibited or misleading content, recipient permission, content approval, and permitted promotional hours. Estimate encoding and segment count and suggest improvements that preserve the original facts. Return a table of issue, rationale and suggested edit, then a revised draft. Clearly label this as a preliminary review, not BTRC or sms.bd approval. Never suggest bypassing filters, approval or account restrictions.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-sbd-prompt data-category="marketers">
+        <article class="sbd-prompt-card">
+          <span class="sbd-category">Marketers</span>
+          <h2>Campaign performance analysis</h2>
+          <p>Turn anonymized delivery and conversion data into useful insights.</p>
+          <details><summary>View full prompt</summary><pre class="sbd-prompt-text" data-prompt-text>Act as an SMS campaign analyst. Analyze these aggregate or anonymized metrics: [SENT_COUNT], [REPORTED_STATUS_COUNTS], [SEGMENTS], [ACTUAL_COST_BDT], [CONVERSIONS] and [REVENUE_IF_AVAILABLE]. Use definitions consistent with https://sms.bd/api; do not treat Sent as proof of delivery unless documented. Calculate meaningful rates, cost per conversion and ROI only when the necessary data is available. Compare results against stated objectives, identify data gaps and recommend practical next tests, message-length improvements and budget adjustments. Do not infer demographics, invent benchmarks or ask for raw phone numbers or customer records. Clearly separate observations from hypotheses.</pre></details>
+          <div class="sbd-prompt-action"><button type="button" class="btn sbd-btn-subtle w-100" data-copy-prompt>Copy prompt</button><p class="sbd-status mt-2 mb-0" data-prompt-status role="status" aria-live="polite"></p></div>
+        </article>
+      </div>
+    </div>
+    <div class="sbd-no-results mt-3" data-role="no-results" hidden>No prompts match your search. Try another keyword or category.</div>
+    <div class="sbd-note mt-4">
+      <div><strong>Bring your AI-powered ideas to life</strong><p>Explore sms.bd's RESTful SMS API and integrate business messaging into your software and automation workflows.</p></div>
+      <a class="btn sbd-btn-primary" href="https://sms.bd/api">Explore SMS API</a>
+    </div>
+    <p class="sbd-muted small mt-3 mb-0">The prompt library is a free collection of text templates, not an AI integration. Opening an assistant takes you to an external website. No prompt is sent automatically. Review the latest <a href="https://sms.bd/Terms_Condition/">terms</a> and <a href="https://sms.bd/Pricing/">pricing</a> before using AI-generated recommendations.</p>
+    <noscript><p class="sbd-policy mt-3">You can still view and manually copy every prompt. Enable JavaScript for search, filters and copy buttons.</p></noscript>
+  </div>
+</section>
+
+</body></html>

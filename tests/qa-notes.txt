@@ -1,0 +1,1 @@
+Browser tests blocked: Chromium returned ERR_BLOCKED_BY_ADMINISTRATOR for local file URLs and localhost preview URLs. CDN fetch failed DNS resolution. No browser interaction or visual verification claimed. HTML structural validation and 70 Node test groups passed. Generated PHP/Python/shell/Node.js syntax checked. Java and C# examples not compiled.

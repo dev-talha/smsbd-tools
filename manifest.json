@@ -1,0 +1,346 @@
+[
+  {
+    "slug": "smart-sms-generator",
+    "name": "Smart SMS Generator",
+    "category": "Message tools",
+    "desc": "Generate three editable message drafts with preview and cost estimation.",
+    "number": 1,
+    "url": "/tools/sms-generator/"
+  },
+  {
+    "slug": "ai-prompt-library",
+    "name": "AI Prompt Library",
+    "category": "AI prompts",
+    "desc": "18 ready-to-copy prompts for developers, businesses and marketers.",
+    "number": 2,
+    "url": "/tools/ai-prompts/"
+  },
+  {
+    "slug": "sms-character-counter",
+    "name": "Smart SMS Character Counter",
+    "category": "Message tools",
+    "desc": "Count GSM-7, Bangla Unicode, emoji and multipart SMS units as you type.",
+    "number": 3,
+    "url": "/tools/sms-character-counter/"
+  },
+  {
+    "slug": "sms-cost-calculator",
+    "name": "SMS Cost Calculator & Package Advisor",
+    "category": "Cost & planning",
+    "desc": "Estimate message charges and compare every published sms.bd recharge slab.",
+    "number": 4,
+    "url": "/tools/sms-cost-calculator/"
+  },
+  {
+    "slug": "sms-content-analyzer",
+    "name": "Smart SMS Content Analyzer",
+    "category": "Message tools",
+    "desc": "Review message length, brand, language, call to action and selected content risks with a transparent rule-based score.",
+    "number": 5,
+    "url": "/tools/sms-content-analyzer/"
+  },
+  {
+    "slug": "sms-length-optimizer",
+    "name": "Smart SMS Length Optimizer",
+    "category": "Message tools",
+    "desc": "Suggest conservative phrase and spacing improvements and calculate possible segment savings.",
+    "number": 6,
+    "url": "/tools/sms-length-optimizer/"
+  },
+  {
+    "slug": "bulk-phone-number-cleaner",
+    "name": "Bulk Phone Number Cleaner & Validator",
+    "category": "Contact tools",
+    "desc": "Normalize Bangladeshi mobile numbers, remove duplicates and export a clean list.",
+    "number": 7,
+    "url": "/tools/bulk-phone-number-cleaner/"
+  },
+  {
+    "slug": "phone-number-formatter",
+    "name": "Phone Number Formatter",
+    "category": "Contact tools",
+    "desc": "Convert local and international Bangladesh mobile numbers into a consistent format.",
+    "number": 8,
+    "url": "/tools/phone-number-formatter/"
+  },
+  {
+    "slug": "sms-mobile-preview",
+    "name": "SMS Mobile Preview Simulator",
+    "category": "Message tools",
+    "desc": "See a live illustrative phone preview for Branded or Regular SMS.",
+    "number": 9,
+    "url": "/tools/sms-mobile-preview/"
+  },
+  {
+    "slug": "otp-sms-template-generator",
+    "name": "OTP SMS Template Generator",
+    "category": "Message tools",
+    "desc": "Generate three clear verification templates for your own legitimate application.",
+    "number": 10,
+    "url": "/tools/otp-sms-template-generator/"
+  },
+  {
+    "slug": "sms-spam-checker",
+    "name": "SMS Spam & Content Risk Checker",
+    "category": "Message tools",
+    "desc": "Identify selected risky phrases and review common content-policy warning signs.",
+    "number": 11,
+    "url": "/tools/sms-spam-checker/"
+  },
+  {
+    "slug": "sms-campaign-planner",
+    "name": "SMS Campaign Planner",
+    "category": "Cost & planning",
+    "desc": "Plan campaign batches, allowed promotional hours and estimated costs.",
+    "number": 12,
+    "url": "/tools/sms-campaign-planner/"
+  },
+  {
+    "slug": "sms-campaign-readiness-checker",
+    "name": "SMS Campaign Readiness Checker",
+    "category": "Cost & planning",
+    "desc": "Review consent, content approval, language, sender, timing, testing and balance before a campaign.",
+    "number": 13,
+    "url": "/tools/sms-campaign-readiness-checker/"
+  },
+  {
+    "slug": "sms-marketing-roi-calculator",
+    "name": "SMS Marketing ROI Calculator",
+    "category": "Cost & planning",
+    "desc": "Model campaign costs, revenue, margin, break-even conversion and estimated ROI.",
+    "number": 14,
+    "url": "/tools/sms-marketing-roi-calculator/"
+  },
+  {
+    "slug": "sms-api-code-generator",
+    "name": "SMS API Code Generator",
+    "category": "Developer tools",
+    "desc": "Generate server-side integration examples for the documented sms.bd API operations.",
+    "number": 15,
+    "url": "/tools/sms-api-code-generator/"
+  },
+  {
+    "slug": "sms-api-request-builder",
+    "name": "SMS API Request Builder",
+    "category": "Developer tools",
+    "desc": "Build a correctly structured sample HTTP request with documented fields and placeholders.",
+    "number": 16,
+    "url": "/tools/sms-api-request-builder/"
+  },
+  {
+    "slug": "sms-api-error-code-finder",
+    "name": "SMS API Error Code Finder",
+    "category": "Developer tools",
+    "desc": "Look up documented API result codes and practical troubleshooting guidance.",
+    "number": 17,
+    "url": "/tools/sms-api-error-code-finder/"
+  },
+  {
+    "slug": "sms-delivery-report-analyzer",
+    "name": "SMS Delivery Report Analyzer",
+    "category": "Developer tools",
+    "desc": "Analyze CSV or documented API JSON status data and recorded charges locally.",
+    "number": 18,
+    "url": "/tools/sms-delivery-report-analyzer/"
+  },
+  {
+    "slug": "n8n-sms-workflow-generator",
+    "name": "n8n SMS Workflow Generator",
+    "category": "Developer tools",
+    "desc": "Build a manual-trigger workflow draft with an HTTP Request node for sms.bd.",
+    "number": 19,
+    "url": "/tools/n8n-sms-workflow-generator/"
+  },
+  {
+    "slug": "ai-agent-integration-code-builder",
+    "name": "AI Agent Integration Code Builder",
+    "category": "Developer tools",
+    "desc": "Generate a draft-only AI tool schema or server-side Python integration scaffold.",
+    "number": 20,
+    "url": "/tools/ai-agent-integration-code-builder/"
+  },
+  {
+    "slug": "phone-number-validator",
+    "name": "Phone Number Validator",
+    "category": "Contact tools",
+    "desc": "Check Bangladesh mobile number syntax and normalize to standard country-code format.",
+    "number": 21,
+    "url": "/tools/phone-number-validator/"
+  },
+  {
+    "slug": "bulk-sms-cost-estimator",
+    "name": "Bulk SMS Cost Estimator",
+    "category": "Cost & planning",
+    "desc": "Calculate campaign segment charges across package slabs for large audiences.",
+    "number": 22,
+    "url": "/tools/bulk-sms-cost-estimator/"
+  },
+  {
+    "slug": "sms-unicode-detector",
+    "name": "SMS Unicode Detector",
+    "category": "Message tools",
+    "desc": "Inspect Unicode and GSM extension characters, code points and encoding impact.",
+    "number": 23,
+    "url": "/tools/sms-unicode-detector/"
+  },
+  {
+    "slug": "sms-sender-id-validator",
+    "name": "SMS Sender ID Validator",
+    "category": "Developer tools",
+    "desc": "Check a proposed Sender ID against a common alphanumeric-format heuristic.",
+    "number": 24,
+    "url": "/tools/sms-sender-id-validator/"
+  },
+  {
+    "slug": "sms-link-analyzer",
+    "name": "SMS Link Analyzer",
+    "category": "Message tools",
+    "desc": "Inspect URL structure and selected warning signs without visiting any link.",
+    "number": 25,
+    "url": "/tools/sms-link-analyzer/"
+  },
+  {
+    "slug": "personalized-sms-generator",
+    "name": "Personalized SMS Generator",
+    "category": "Message tools",
+    "desc": "Use template variables and local CSV sample records to create personalized drafts.",
+    "number": 26,
+    "url": "/tools/personalized-sms-generator/"
+  },
+  {
+    "slug": "sms-template-builder",
+    "name": "SMS Template Builder",
+    "category": "Message tools",
+    "desc": "Create reusable message templates, preview substituted values and export sample drafts.",
+    "number": 27,
+    "url": "/tools/sms-template-builder/"
+  },
+  {
+    "slug": "smart-audience-segment-builder",
+    "name": "Smart Audience Segment Builder",
+    "category": "Contact tools",
+    "desc": "Filter customer CSV rows using clear matching rules and export a selected segment.",
+    "number": 28,
+    "url": "/tools/smart-audience-segment-builder/"
+  },
+  {
+    "slug": "sms-schedule-planner",
+    "name": "SMS Schedule Planner",
+    "category": "Cost & planning",
+    "desc": "Generate a Bangladesh-time sending timetable for batches of recipients.",
+    "number": 29,
+    "url": "/tools/sms-schedule-planner/"
+  },
+  {
+    "slug": "sms-campaign-ab-test-planner",
+    "name": "SMS Campaign A/B Test Planner",
+    "category": "Cost & planning",
+    "desc": "Compare two draft messages, allocate recipients and estimate split-test costs.",
+    "number": 30,
+    "url": "/tools/sms-campaign-ab-test-planner/"
+  },
+  {
+    "slug": "bangla-sms-template-generator",
+    "name": "Bangla SMS Template Generator",
+    "category": "Message tools",
+    "desc": "Generate practical Bangla message drafts for ten business purposes.",
+    "number": 31,
+    "url": "/tools/bangla-sms-template-generator/"
+  },
+  {
+    "slug": "sms-cta-generator",
+    "name": "SMS CTA Generator",
+    "category": "Message tools",
+    "desc": "Select a business objective and generate three Bangla call-to-action options.",
+    "number": 32,
+    "url": "/tools/sms-cta-generator/"
+  },
+  {
+    "slug": "sms-budget-planner",
+    "name": "SMS Budget Planner",
+    "category": "Cost & planning",
+    "desc": "Find how many recipients your available SMS spending balance can cover.",
+    "number": 33,
+    "url": "/tools/sms-budget-planner/"
+  },
+  {
+    "slug": "sms-contact-csv-generator",
+    "name": "SMS Contact CSV Generator",
+    "category": "Contact tools",
+    "desc": "Create a simple clean one-column CSV recipient list for campaign preparation.",
+    "number": 34,
+    "url": "/tools/sms-contact-csv-generator/"
+  },
+  {
+    "slug": "sms-api-response-analyzer",
+    "name": "SMS API Response Analyzer",
+    "category": "Developer tools",
+    "desc": "Inspect an API JSON response, error code, request fields and recipient count.",
+    "number": 35,
+    "url": "/tools/sms-api-response-analyzer/"
+  },
+  {
+    "slug": "json-formatter-validator",
+    "name": "JSON Formatter & Validator",
+    "category": "Developer tools",
+    "desc": "Validate, prettify and minify JSON safely inside your browser.",
+    "number": 36,
+    "url": "/tools/json-formatter-validator/"
+  },
+  {
+    "slug": "url-encoder-decoder",
+    "name": "URL Encoder & Decoder",
+    "category": "Developer tools",
+    "desc": "Encode or decode SMS message components for HTTP requests.",
+    "number": 37,
+    "url": "/tools/url-encoder-decoder/"
+  },
+  {
+    "slug": "sms-webhook-payload-simulator",
+    "name": "SMS Webhook Payload Simulator",
+    "category": "Developer tools",
+    "desc": "Build a sample event payload for your own application to trigger SMS automation.",
+    "number": 38,
+    "url": "/tools/sms-webhook-payload-simulator/"
+  },
+  {
+    "slug": "mcp-configuration-generator",
+    "name": "MCP Configuration Generator",
+    "category": "Developer tools",
+    "desc": "Create local MCP host configuration or a draft-only Python tool scaffold.",
+    "number": 39,
+    "url": "/tools/mcp-configuration-generator/"
+  },
+  {
+    "slug": "similar-sms-finder",
+    "name": "Similar SMS Finder",
+    "category": "Advanced smart tools",
+    "desc": "Compare draft messages using normalized word overlap and rank similar text.",
+    "number": 40,
+    "url": "/tools/similar-sms-finder/"
+  },
+  {
+    "slug": "contact-name-similarity-checker",
+    "name": "Contact Name Similarity Checker",
+    "category": "Advanced smart tools",
+    "desc": "Compare names with a normalized edit-distance score to identify possible duplicates.",
+    "number": 41,
+    "url": "/tools/contact-name-similarity-checker/"
+  },
+  {
+    "slug": "sms-performance-estimator",
+    "name": "SMS Performance Estimator",
+    "category": "Advanced smart tools",
+    "desc": "Use aggregate historical conversion data to model a future campaign scenario.",
+    "number": 42,
+    "url": "/tools/sms-performance-estimator/"
+  },
+  {
+    "slug": "sms-phrase-suggestions",
+    "name": "Smart SMS Phrase Suggestions",
+    "category": "Advanced smart tools",
+    "desc": "Find relevant phrases from a curated Bangla messaging library.",
+    "number": 43,
+    "url": "/tools/sms-phrase-suggestions/"
+  }
+]

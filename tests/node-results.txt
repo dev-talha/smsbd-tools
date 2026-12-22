@@ -1,0 +1,72 @@
+PASS Sample: sms-character-counter
+PASS Sample: sms-cost-calculator
+PASS Sample: sms-content-analyzer
+PASS Sample: sms-length-optimizer
+PASS Sample: bulk-phone-number-cleaner
+PASS Sample: phone-number-formatter
+PASS Sample: sms-mobile-preview
+PASS Sample: otp-sms-template-generator
+PASS Sample: sms-spam-checker
+PASS Sample: sms-campaign-planner
+PASS Sample: sms-campaign-readiness-checker
+PASS Sample: sms-marketing-roi-calculator
+PASS Sample: sms-api-code-generator
+PASS Sample: sms-api-request-builder
+PASS Sample: sms-api-error-code-finder
+PASS Sample: sms-delivery-report-analyzer
+PASS Sample: n8n-sms-workflow-generator
+PASS Sample: ai-agent-integration-code-builder
+PASS Sample: phone-number-validator
+PASS Sample: bulk-sms-cost-estimator
+PASS Sample: sms-unicode-detector
+PASS Sample: sms-sender-id-validator
+PASS Sample: sms-link-analyzer
+PASS Sample: personalized-sms-generator
+PASS Sample: sms-template-builder
+PASS Sample: smart-audience-segment-builder
+PASS Sample: sms-schedule-planner
+PASS Sample: sms-campaign-ab-test-planner
+PASS Sample: bangla-sms-template-generator
+PASS Sample: sms-cta-generator
+PASS Sample: sms-budget-planner
+PASS Sample: sms-contact-csv-generator
+PASS Sample: sms-api-response-analyzer
+PASS Sample: json-formatter-validator
+PASS Sample: url-encoder-decoder
+PASS Sample: sms-webhook-payload-simulator
+PASS Sample: mcp-configuration-generator
+PASS Sample: similar-sms-finder
+PASS Sample: contact-name-similarity-checker
+PASS Sample: sms-performance-estimator
+PASS Sample: sms-phrase-suggestions
+PASS Encoding GSM-7 0/0
+PASS Encoding GSM-7 160/1
+PASS Encoding GSM-7 161/2
+PASS Encoding GSM-7 160/1
+PASS Encoding GSM-7 306/3
+PASS Encoding Unicode 70/1
+PASS Encoding Unicode 71/2
+PASS Encoding Unicode 70/1
+PASS Encoding Unicode 134/3
+PASS All ten original generator purposes
+PASS All ten package rates
+PASS BD normalization and Bangla digits
+PASS Contacts duplicates, invalid and format
+PASS CSV quoted field and multiline
+PASS CSV formula protection
+PASS API multiple requires approved campaign
+PASS API missing approved content ID rejected
+PASS API duplicate recipient rejected
+PASS Campaign content and ID accepted
+PASS Report/balance endpoints
+PASS Reject impossible date
+PASS Promotional campaign shift to 06:00
+PASS No falsely confirmed delivery
+PASS Budget calculation zero allowed
+PASS Reject bad JSON
+PASS URL encoding preserves spaces
+PASS n8n draft disabled, no real credentials
+PASS Agent schema is draft only
+PASS Similarity checks
+
+70 test groups passed.

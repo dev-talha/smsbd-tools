@@ -1,0 +1,136 @@
+<section class="sbd-tools sbd-suite py-5" data-sbd-suite="sms-mobile-preview" data-live="yes" data-hide-metrics="yes" data-hide-output="yes" data-hide-status="yes" aria-labelledby="sbd-sms-mobile-preview-title">
+ <div class="container sbd-container">
+  <div class="sbd-intro mb-4">
+   <span class="sbd-eyebrow"><span class="sbd-spark" aria-hidden="true">✦</span> FREE SMART SMS TOOL</span>
+   <h1 class="sbd-title" id="sbd-sms-mobile-preview-title">SMS Preview &amp; Cost Simulator</h1>
+   <p class="sbd-lead">Preview Branded or Regular SMS on a mobile screen with live character count and cost estimation.</p>
+  </div>
+  <div class="row g-4 align-items-start">
+   <div class="col-lg-6"><div class="sbd-panel">
+    <div class="sbd-panel-heading"><div><h2>Enter your details</h2><p>Message tools · Live calculation</p></div><button type="button" class="btn sbd-btn-subtle" data-suite-example>Try example</button></div>
+    <form novalidate><div class="row g-3">
+<div class="col-md-7">
+ <div class="sbd-label-row"><label class="form-label" for="sbd-sms-mobile-preview-brand">Company / brand name <span class="text-danger">*</span></label><span class="sbd-tip-wrap"><button type="button" class="sbd-tip-icon" aria-label="Brand name info">i</button><span class="sbd-tip-box" role="tooltip">Required in every SMS content to identify your business.</span></span></div>
+ <input class="form-control" type="text" id="sbd-sms-mobile-preview-brand" data-field="brand" data-example="Alpha Mart" value="Alpha Mart" maxlength="50" autocomplete="organization">
+ <div class="text-danger small mt-1" data-field-error="brand" role="alert" hidden></div>
+</div>
+<div class="col-md-5">
+ <div class="sbd-label-row"><label class="form-label" for="sbd-sms-mobile-preview-type">SMS type</label><span class="sbd-tip-wrap"><button type="button" class="sbd-tip-icon" aria-label="SMS type info">i</button><span class="sbd-tip-box sbd-tip-box-lg" role="tooltip"><ul class="sbd-tip-list"><li><strong>Regular SMS (Non-Masking):</strong> Sent from a numeric number (e.g. 09644-940164) at a lower rate.</li><li><strong>Branded SMS (Masking):</strong> Shows your company/brand name as Sender ID (requires approval).</li></ul></span></span></div><select class="form-select" id="sbd-sms-mobile-preview-type" data-field="type" data-example="regular" ><option value="regular" selected>Regular SMS</option><option value="branded">Branded SMS</option></select>
+</div>
+<div class="col-md-7">
+ <label class="form-label" for="sbd-sms-mobile-preview-purpose">SMS purpose</label>
+ <select class="form-select" id="sbd-sms-mobile-preview-purpose" data-field="purpose" data-example="otp">
+  <option value="offer">Promotional / Campaign</option>
+  <option value="otp" selected>OTP / verification</option>
+  <option value="order">Order confirmation</option>
+  <option value="shipping">Shipment update</option>
+  <option value="payment">Payment reminder</option>
+  <option value="appointment">Appointment reminder</option>
+  <option value="renewal">Service renewal</option>
+  <option value="event">Event reminder</option>
+  <option value="notice">Business notice</option>
+  <option value="cart">Abandoned cart reminder</option>
+  <option value="other">Other / Custom SMS</option>
+ </select>
+</div>
+<div class="col-md-5">
+ <label class="form-label" for="sbd-sms-mobile-preview-language">Message language</label>
+ <select class="form-select" id="sbd-sms-mobile-preview-language" data-field="language" data-example="bn">
+  <option value="bn" selected>Bangla</option>
+  <option value="en">English</option>
+ </select>
+</div>
+<div class="col-md-12 mt-1" data-promo-note hidden><div class="sbd-promo-note">Campaign SMS must be in Bangla (English brand name, phone, link &amp; email allowed).</div></div>
+<div class="col-md-12">
+ <div class="sbd-label-row"><label class="form-label" for="sbd-sms-mobile-preview-message">SMS content</label><span class="sbd-tip-wrap"><button type="button" class="sbd-tip-icon" aria-label="SMS content info">i</button><span class="sbd-tip-box sbd-tip-box-lg" role="tooltip"><ul class="sbd-tip-list"><li>Company / brand name must be at the start or end.</li><li><strong>English (GSM-7):</strong> 160 chars (1st) / 153 (multipart), max 8 SMS (1,224 chars). Extended (<code>~^{}[]|€</code>) = 2.</li><li><strong>Bangla / Unicode &amp; Emoji:</strong> 70 chars (1st) / 67 (multipart), max 6 SMS (402 chars).</li></ul></span></span></div><textarea class="form-control sbd-suite-textarea" id="sbd-sms-mobile-preview-message" data-field="message" data-example="Alpha Mart: লগইন-এর OTP [OTP]। মেয়াদ ৫ মিনিট। কোডটি কাউকে জানাবেন না।" rows="4" >Alpha Mart: লগইন-এর OTP [OTP]। মেয়াদ ৫ মিনিট। কোডটি কাউকে জানাবেন না।</textarea>
+ <div class="d-flex justify-content-end small text-muted mt-1" data-inline-counter aria-live="polite"></div>
+ <div class="text-danger small mt-1" data-field-error="message" role="alert" hidden></div>
+ 
+ </div></div>
+     <div class="sbd-preview-cost" data-preview-cost>
+      <div class="sbd-preview-cost-title"><span>Estimated SMS Cost</span><span class="text-muted fw-normal" data-cost-slab>Basic · Regular</span></div>
+      <div class="row g-2">
+       <div class="col-6">
+        <label class="form-label small mb-1" for="sbd-sms-mobile-preview-package">SMS package</label>
+        <select class="form-select form-select-sm" id="sbd-sms-mobile-preview-package" data-field="package" data-example="basic"><option value="basic" selected>Basic · ৳1,500</option><option value="standard">Standard · ৳10,000</option><option value="business">Business · ৳22,000</option><option value="enterprise">Enterprise · ৳50,000</option><option value="platinum">Platinum · ৳90,000</option></select>
+       </div>
+       <div class="col-6">
+        <label class="form-label small mb-1" for="sbd-sms-mobile-preview-recipients">Recipients</label>
+        <input class="form-control form-control-sm" type="number" id="sbd-sms-mobile-preview-recipients" data-field="recipients" data-example="1000" value="1000" min="1" max="800000000" step="1" autocomplete="off">
+        <div class="text-danger small mt-1" data-field-error="recipients" role="alert" hidden></div>
+       </div>
+      </div>
+      <div class="sbd-preview-cost-grid" aria-live="polite">
+       <div class="sbd-preview-cost-item"><small>Rate / SMS</small><strong data-cost-rate>৳0.40</strong></div>
+       <div class="sbd-preview-cost-item"><small>Billable SMS</small><strong data-cost-bill>1,000</strong></div>
+       <div class="sbd-preview-cost-item"><small>Estimated cost</small><strong data-cost-total>৳400.00</strong></div>
+      </div>
+     </div>
+     <div class="d-flex align-items-center justify-content-between gap-2 mt-3"><p class="sbd-status mb-0" data-suite-status role="status" aria-live="polite"></p><div class="d-flex gap-2"><button class="btn sbd-btn-subtle d-inline-flex align-items-center gap-1" type="reset"><i class="ti ti-refresh" aria-hidden="true"></i> Reset</button><button class="btn sbd-btn-primary d-inline-flex align-items-center gap-1" type="submit"><i class="ti ti-send" aria-hidden="true"></i> Send SMS</button></div></div>
+    </form>
+   </div></div>
+   <div class="col-lg-6"><div class="sbd-panel sbd-suite-results">
+    <div class="sbd-suite-empty"><span aria-hidden="true">✦</span><strong>Results will appear here</strong><p>Enter your details or try the sample inputs.</p></div>
+    <div data-suite-result hidden>
+     <div class="sbd-suite-metrics" data-suite-metrics aria-live="polite"></div>
+     <div class="sbd-preview my-3" data-suite-preview hidden>
+      <div class="sbd-preview-controls">
+       <button type="button" class="sbd-preview-tab" data-phone-tab="inbox">Inbox</button>
+       <button type="button" class="sbd-preview-tab is-active" data-phone-tab="details">Message Details</button>
+       <button type="button" class="sbd-preview-tab" data-phone-replay>&#8635; Replay Flow</button>
+      </div>
+      <div class="sbd-phone-wrap"><div class="sbd-phone">
+       <div class="sbd-phone-screen">
+        <div class="sbd-phone-top"><span data-phone-clock>9:41</span><div class="sbd-phone-island" aria-hidden="true"></div><span class="sbd-phone-icons" aria-hidden="true"><svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><rect x="0" y="6" width="2.5" height="4" rx=".6"/><rect x="3.8" y="4" width="2.5" height="6" rx=".6"/><rect x="7.6" y="2" width="2.5" height="8" rx=".6"/><rect x="11.4" y="0" width="2.5" height="10" rx=".6"/></svg><svg width="18" height="10" viewBox="0 0 18 10" fill="none"><rect x=".5" y=".5" width="14" height="9" rx="2" stroke="currentColor"/><rect x="2" y="2" width="10" height="6" rx="1" fill="currentColor"/><rect x="15.5" y="3" width="1.8" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+        <div class="sbd-phone-toast" aria-hidden="true"><div class="sbd-toast-app"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg></div><div class="sbd-toast-body"><div class="sbd-toast-head"><span class="sbd-toast-sender" data-sender></span><span class="sbd-toast-now">Now</span></div><div class="sbd-toast-msg" data-message></div></div></div>
+        <div class="sbd-phone-error" data-phone-error role="alert"><div class="sbd-phone-error-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div><strong>Message Cannot Be Sent</strong><p data-phone-error-text></p></div>
+        <div class="sbd-phone-viewport">
+         <div class="sbd-phone-track">
+          <div class="sbd-phone-view">
+           <div class="sbd-inbox-head"><div class="sbd-inbox-title"><strong>Messages</strong></div><div class="sbd-inbox-search" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>Search</div></div>
+           <div class="sbd-inbox-list">
+            <div class="sbd-inbox-item is-new" data-inbox-open role="button" tabindex="0" aria-label="Open incoming SMS">
+             <span class="sbd-unread-dot" aria-hidden="true"></span>
+             <div class="sbd-inbox-avatar" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+             <div class="sbd-inbox-meta"><div class="sbd-inbox-row"><span class="sbd-inbox-sender" data-sender></span><span class="sbd-inbox-time">Now &#8250;</span></div><div class="sbd-inbox-snippet" data-message></div></div>
+            </div>
+            <div class="sbd-inbox-item" aria-hidden="true">
+             <span class="sbd-unread-dot" style="opacity:0"></span>
+             <div class="sbd-inbox-avatar is-muted">bK</div>
+             <div class="sbd-inbox-meta"><div class="sbd-inbox-row"><span class="sbd-inbox-sender">bKash</span><span class="sbd-inbox-time is-muted" data-phone-pasttime>10:15 AM &#8250;</span></div><div class="sbd-inbox-snippet">Cash In Tk 2,500.00 successful. Balance Tk 4,120.50.</div></div>
+            </div>
+            <div class="sbd-inbox-item" aria-hidden="true">
+             <span class="sbd-unread-dot" style="opacity:0"></span>
+             <div class="sbd-inbox-avatar is-muted">GP</div>
+             <div class="sbd-inbox-meta"><div class="sbd-inbox-row"><span class="sbd-inbox-sender">Grameenphone</span><span class="sbd-inbox-time is-muted">Yesterday &#8250;</span></div><div class="sbd-inbox-snippet">Your internet pack 2GB has been activated.</div></div>
+            </div>
+            <div class="sbd-inbox-item" aria-hidden="true">
+             <span class="sbd-unread-dot" style="opacity:0"></span>
+             <div class="sbd-inbox-avatar is-muted">01</div>
+             <div class="sbd-inbox-meta"><div class="sbd-inbox-row"><span class="sbd-inbox-sender">88017XXXXXXXX</span><span class="sbd-inbox-time is-muted">Mon &#8250;</span></div><div class="sbd-inbox-snippet">Order #1024 has been confirmed and packed.</div></div>
+            </div>
+           </div>
+           <div class="sbd-phone-home" aria-hidden="true"></div>
+          </div>
+          <div class="sbd-phone-view">
+           <div class="sbd-phone-header"><div class="sbd-phone-header-left"><button type="button" class="sbd-phone-back" data-phone-back aria-label="Back to inbox"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></button><div class="sbd-phone-avatar" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.5-2 4.5-4.5S14.7 3 12 3 7.5 5 7.5 7.5 9.3 12 12 12zm0 2c-3.3 0-7.5 1.7-7.5 5v1h15v-1c0-3.3-4.2-5-7.5-5z"/></svg></div><div class="sbd-phone-contact"><div class="sbd-preview-sender" data-sender></div></div></div><span class="sbd-phone-more" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
+           <div class="sbd-phone-body"><div class="sbd-phone-time" data-phone-msgtime>9:41 AM</div><div class="sbd-message-bubble" data-message></div></div>
+           <div class="sbd-phone-home" aria-hidden="true"></div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div></div>
+     </div>
+     <ul class="sbd-suite-notes" data-suite-notes></ul>
+     <div class="table-responsive sbd-suite-table-wrap" data-suite-table hidden></div>
+     <textarea class="form-control sbd-suite-output mt-3" data-suite-output readonly rows="8" aria-label="Generated output" hidden></textarea>
+     <div class="d-flex flex-wrap justify-content-center gap-2 mt-3" data-suite-actions hidden><button type="button" class="btn sbd-btn-subtle d-inline-flex align-items-center gap-1" data-suite-download><i class="ti ti-download" aria-hidden="true"></i> Download (.txt)</button><button type="button" class="btn sbd-btn-primary d-inline-flex align-items-center justify-content-center gap-1" data-suite-copy><i class="ti ti-copy" aria-hidden="true"></i> Copy SMS</button></div>
+    </div>
+   </div></div>
+  </div>
+  <div class="sbd-note mt-4"><div><strong>Ready to test real SMS with sms.bd?</strong><p class="mb-0">Create a free account and test with free SMS credits — no credit card required.</p></div><div class="d-flex flex-wrap gap-2"><a class="btn sbd-btn-subtle" href="https://sms.bd/Pricing/">View pricing</a><a class="btn sbd-btn-primary" href="https://sms.bd/signup/">Get started free</a></div></div>
+  <p class="sbd-muted small mt-3 mb-0">Rule-based utility; no data is sent to a server by this tool. Use only data you are authorized to process. <a href="https://sms.bd/api">API documentation</a> · <a href="https://sms.bd/Terms_Condition/">Terms &amp; conditions</a> · <a href="/tools/ai-prompts/">AI prompt library</a>.</p>
+  <noscript><p class="sbd-policy mt-3">Enable JavaScript to use this tool.</p></noscript>
+ </div>
+</section>

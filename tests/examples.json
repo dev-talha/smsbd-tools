@@ -1,0 +1,241 @@
+{
+  "sms-character-counter": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।"
+  },
+  "sms-cost-calculator": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "recipients": "1000",
+    "package": "basic",
+    "type": "regular",
+    "recharge": "1500"
+  },
+  "sms-content-analyzer": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "brand": "Alpha Mart",
+    "purpose": "marketing"
+  },
+  "sms-length-optimizer": {
+    "message": "Alpha Mart: আপনাকে জানানো যাচ্ছে যে  সব পোশাকে ২০% ছাড়।",
+    "recipients": "1000",
+    "package": "basic",
+    "type": "regular"
+  },
+  "bulk-phone-number-cleaner": {
+    "numbers": "01700000000\n8801700000000\n01800000000\n+8801900000000\n01234567890",
+    "column": "1",
+    "header": "no",
+    "format": "intl"
+  },
+  "phone-number-formatter": {
+    "numbers": "01700000000\n8801700000000\n01800000000\n+8801900000000\n01234567890",
+    "column": "1",
+    "header": "no",
+    "format": "intl"
+  },
+  "sms-mobile-preview": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "type": "regular",
+    "sender": "AlphaMart",
+    "number": "8801XXXXXXXXX"
+  },
+  "otp-sms-template-generator": {
+    "brand": "Alpha Mart",
+    "language": "bn",
+    "purpose": "লগইন",
+    "validity": "৫ মিনিট"
+  },
+  "sms-spam-checker": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "brand": "Alpha Mart",
+    "purpose": "marketing"
+  },
+  "sms-campaign-planner": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "purpose": "marketing",
+    "recipients": "5000",
+    "batch": "1000",
+    "gap": "30",
+    "start": "",
+    "package": "basic",
+    "type": "regular"
+  },
+  "sms-campaign-readiness-checker": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "brand": "Alpha Mart",
+    "recipients": "1000",
+    "package": "basic",
+    "type": "regular",
+    "balance": "1500",
+    "consent": "no",
+    "approval": "no",
+    "test": "no",
+    "sender": "no",
+    "start": ""
+  },
+  "sms-marketing-roi-calculator": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "recipients": "1000",
+    "package": "basic",
+    "type": "regular",
+    "conversion": "2",
+    "order": "1000",
+    "margin": "30",
+    "other": "200"
+  },
+  "sms-api-code-generator": {
+    "action": "send",
+    "method": "POST",
+    "campaign": "no",
+    "to": "01700000000",
+    "message": "Alpha Mart: Your login OTP is [OTP]. Do not share it.",
+    "content": "",
+    "sender": "",
+    "schedule": "",
+    "id": "12345",
+    "language": "curl"
+  },
+  "sms-api-request-builder": {
+    "action": "send",
+    "method": "POST",
+    "campaign": "no",
+    "to": "01700000000",
+    "message": "Alpha Mart: Your login OTP is [OTP]. Do not share it.",
+    "content": "",
+    "sender": "",
+    "schedule": "",
+    "id": "12345"
+  },
+  "sms-api-error-code-finder": {
+    "code": "417"
+  },
+  "sms-delivery-report-analyzer": {
+    "data": "number,status,charge\n8801700000000,Sent,0.40\n8801800000000,Delivered,0.40\n8801900000000,Failed,0.00\n8801600000000,Pending,0.00"
+  },
+  "n8n-sms-workflow-generator": {
+    "campaign": "no",
+    "to": "01700000000",
+    "message": "Alpha Mart: Your login OTP is [OTP]. Do not share it.",
+    "content": "",
+    "sender": "",
+    "schedule": ""
+  },
+  "ai-agent-integration-code-builder": {
+    "mode": "schema"
+  },
+  "phone-number-validator": {
+    "number": "01700000000"
+  },
+  "bulk-sms-cost-estimator": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "recipients": "10000",
+    "package": "basic",
+    "type": "regular",
+    "recharge": "10000"
+  },
+  "sms-unicode-detector": {
+    "message": "Alpha Mart: Offer 20% € 🎉"
+  },
+  "sms-sender-id-validator": {
+    "sender": "AlphaMart"
+  },
+  "sms-link-analyzer": {
+    "message": "Alpha Mart: বিস্তারিত জানতে https://example.com/offer ভিজিট করুন।"
+  },
+  "personalized-sms-generator": {
+    "brand": "Alpha Mart",
+    "message": "{{brand}}: প্রিয় {{name}}, আপনার অর্ডার {{order}} নিশ্চিত হয়েছে।",
+    "data": "name,order\nSample A,ORD-101\nSample B,ORD-102"
+  },
+  "sms-template-builder": {
+    "brand": "Alpha Mart",
+    "message": "{{brand}}: আপনার {{service}} সেবা {{date}} তারিখে শেষ হবে।",
+    "data": "service,date\nহোস্টিং,৩১ ডিসেম্বর\nডোমেইন,৫ জানুয়ারি"
+  },
+  "smart-audience-segment-builder": {
+    "data": "number,group,city\n01700000000,retail,Bogura\n8801800000000,retail,Dhaka\n8801900000000,wholesale,Bogura",
+    "column": "group",
+    "operator": "eq",
+    "value": "retail"
+  },
+  "sms-schedule-planner": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "purpose": "marketing",
+    "recipients": "5000",
+    "batch": "1000",
+    "gap": "30",
+    "start": "",
+    "package": "basic",
+    "type": "regular"
+  },
+  "sms-campaign-ab-test-planner": {
+    "a": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "b": "Alpha Mart: আজই ২০% ছাড়ে কেনাকাটা করুন।",
+    "recipients": "1000",
+    "split": "50",
+    "package": "basic",
+    "type": "regular"
+  },
+  "bangla-sms-template-generator": {
+    "brand": "Alpha Mart",
+    "purpose": "offer",
+    "detail": "সব পোশাকে ২০% ছাড়",
+    "extra": "আজই যোগাযোগ করুন"
+  },
+  "sms-cta-generator": {
+    "brand": "Alpha Mart",
+    "action": "shop",
+    "detail": "৩১ ডিসেম্বর পর্যন্ত"
+  },
+  "sms-budget-planner": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "package": "basic",
+    "type": "regular",
+    "budget": "1000"
+  },
+  "sms-contact-csv-generator": {
+    "numbers": "01700000000\n8801700000000\n01800000000\n+8801900000000\n01234567890",
+    "column": "1",
+    "header": "no",
+    "includeHeader": "yes"
+  },
+  "sms-api-response-analyzer": {
+    "data": "{\"error\":0,\"msg\":\"Success\",\"data\":{\"request_id\":12345,\"request_status\":\"Complete\",\"request_charge\":\"0.8000\",\"recipients\":[{\"number\":\"8801700000000\",\"charge\":\"0.4000\",\"status\":\"Sent\"},{\"number\":\"8801800000000\",\"charge\":\"0.4000\",\"status\":\"Sent\"}]}}"
+  },
+  "json-formatter-validator": {
+    "data": "{\"error\":0,\"data\":{\"request_id\":12345}}",
+    "mode": "pretty"
+  },
+  "url-encoder-decoder": {
+    "data": "Alpha Mart: আপনার OTP [OTP]",
+    "mode": "encode",
+    "form": "no"
+  },
+  "sms-webhook-payload-simulator": {
+    "event": "order.created",
+    "brand": "Alpha Mart",
+    "reference": "EVENT-1001",
+    "to": "01700000000",
+    "message": "Alpha Mart: আপনার অর্ডার নিশ্চিত হয়েছে।"
+  },
+  "mcp-configuration-generator": {
+    "mode": "config",
+    "name": "smsbd-draft-tools",
+    "command": "python",
+    "path": "/path/to/smsbd_mcp.py"
+  },
+  "similar-sms-finder": {
+    "message": "Alpha Mart: সব পোশাকে ২০% ছাড়। আজই যোগাযোগ করুন।",
+    "data": "Alpha Mart: সব পোশাকে ২০% ছাড়।\nAlpha Mart: আপনার অর্ডার নিশ্চিত হয়েছে।\nAlpha Mart: আজই যোগাযোগ করুন।"
+  },
+  "contact-name-similarity-checker": {
+    "name": "Sample Rahman",
+    "data": "Sample Rahman\nSampel Rahman\nSample R.\nAnother Person"
+  },
+  "sms-performance-estimator": {
+    "data": "sent,conversions\n1000,20\n2000,50\n1500,30",
+    "recipients": "5000"
+  },
+  "sms-phrase-suggestions": {
+    "query": "যোগাযোগ"
+  }
+}

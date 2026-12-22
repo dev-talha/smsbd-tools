@@ -1,0 +1,136 @@
+<section class="sbd-tools sbd-generator py-5" data-sbd-generator aria-labelledby="sbd-gen-title">
+  <div class="container sbd-container">
+    <div class="sbd-intro mb-4">
+      <span class="sbd-eyebrow"><span class="sbd-spark" aria-hidden="true">✦</span> FREE SMART SMS TOOL</span>
+      <h1 id="sbd-gen-title" class="sbd-title">Smart SMS Generator</h1>
+      <p class="sbd-lead">Create business-ready SMS drafts in seconds. Choose a purpose, enter your details, and get editable message ideas, a mobile preview and an estimated SMS cost.</p>
+      <div class="sbd-pills">
+        <span>✓ No signup required</span><span>✓ Bangla &amp; English OTP</span><span>✓ Private, browser-based processing</span>
+      </div>
+    </div>
+    <div class="row g-4 sbd-grid">
+      <div class="col-lg-6">
+        <div class="sbd-panel h-100">
+          <div class="sbd-panel-heading">
+            <div><span class="sbd-step">01</span><h2>Tell us about your SMS</h2><p>Enter your business details to create three ready-to-edit drafts.</p></div>
+            <button class="btn sbd-btn-subtle" type="button" data-role="sample">Try example</button>
+          </div>
+          <form data-role="form" class="sbd-form">
+            <div class="mb-3">
+              <label class="form-label" for="sbd-gen-brand">Brand or company name <span class="sbd-required">*</span></label>
+              <input class="form-control" id="sbd-gen-brand" data-role="brand" placeholder="e.g. Alpha Mart" maxlength="60" required autocomplete="organization">
+              <div class="form-text">Included in every message to identify your business.</div>
+            </div>
+            <div class="row g-3 mb-3">
+              <div class="col-sm-7">
+                <label class="form-label" for="sbd-gen-purpose">SMS purpose</label>
+                <select class="form-select" id="sbd-gen-purpose" data-role="purpose">
+                  <option value="offer">Promotional offer</option>
+                  <option value="otp">OTP / verification</option>
+                  <option value="order">Order confirmation</option>
+                  <option value="shipping">Shipment update</option>
+                  <option value="payment">Payment reminder</option>
+                  <option value="appointment">Appointment reminder</option>
+                  <option value="renewal">Service renewal</option>
+                  <option value="event">Event reminder</option>
+                  <option value="notice">Business notice</option>
+                  <option value="cart">Abandoned cart reminder</option>
+                </select>
+              </div>
+              <div class="col-sm-5">
+                <label class="form-label" for="sbd-gen-language">Message language</label>
+                <select class="form-select" id="sbd-gen-language" data-role="language">
+                  <option value="bn">Bangla</option><option value="en">English</option>
+                </select>
+              </div>
+            </div>
+            <p class="sbd-inline-note mb-3" data-role="language-note">Promotional and notification messages must be drafted in Bengali under sms.bd's published terms.</p>
+            <div class="mb-3">
+              <label class="form-label" for="sbd-gen-detail"><span data-role="detail-label">Offer details</span> <span class="sbd-required" data-role="detail-required">*</span></label>
+              <textarea class="form-control" id="sbd-gen-detail" data-role="detail" rows="2" maxlength="200" required placeholder="যেমন: সব পোশাকে ২০% ছাড়"></textarea>
+              <div class="form-text" data-role="detail-help">Provide only real, confirmed offer details.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="sbd-gen-extra"><span data-role="extra-label">Call to action / additional information</span> <span class="sbd-muted">(optional)</span></label>
+              <input class="form-control" id="sbd-gen-extra" data-role="extra" maxlength="120" placeholder="যেমন: ৩১ ডিসেম্বর পর্যন্ত অফার">
+              <div class="form-text" data-role="extra-help">Add an accurate deadline, next step or contact detail.</div>
+            </div>
+            <div class="sbd-policy mb-3"><strong>Before sending:</strong> Use an identifiable brand, obtain required content approval, and send promotional campaigns only between 6:00 AM and 11:59 PM Bangladesh time. Follow recipient consent and <a href="https://sms.bd/Terms_Condition/" target="_blank" rel="noopener noreferrer">sms.bd terms</a>.</div>
+            <div class="d-flex flex-wrap gap-2">
+              <button type="submit" class="btn sbd-btn-primary flex-grow-1"><span aria-hidden="true">✦</span> Generate SMS drafts</button>
+              <button type="button" data-role="reset" class="btn sbd-btn-subtle">Reset</button>
+            </div>
+            <p data-role="form-status" class="sbd-status mt-2 mb-0" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="sbd-panel h-100">
+          <div class="sbd-panel-heading">
+            <div><span class="sbd-step">02</span><h2>Your SMS drafts</h2><p>Choose a style, edit your message, and copy the final draft.</p></div>
+          </div>
+          <div class="sbd-empty" data-role="empty">
+            <div class="sbd-empty-icon" aria-hidden="true">✦</div>
+            <h3>Your message starts here</h3><p>Complete the form or try an example to see three message options.</p>
+          </div>
+          <div data-role="results" hidden>
+            <div class="sbd-variants mb-3" data-role="variants" role="group" aria-label="Choose SMS style"></div>
+            <label class="form-label" for="sbd-gen-message">Edit selected message</label>
+            <textarea class="form-control sbd-message" id="sbd-gen-message" data-role="message" rows="4" maxlength="3000" spellcheck="true"></textarea>
+            <div class="sbd-metrics my-3" aria-live="polite">
+              <div><small>Encoding</small><strong data-role="encoding">—</strong></div>
+              <div><small>Units used</small><strong data-role="units">0</strong></div>
+              <div><small>SMS segments</small><strong data-role="segments">0</strong></div>
+              <div><small>Units to next segment</small><strong data-role="remaining">0</strong></div>
+            </div>
+            <div class="sbd-insight mb-3" role="status" data-role="insight"></div>
+            <div class="sbd-preview mb-3">
+              <div class="sbd-preview-label">MESSAGE PREVIEW <span>Illustrative</span></div>
+              <div class="sbd-preview-sender" data-role="preview-sender">Business SMS</div>
+              <div class="sbd-message-bubble" data-role="preview-message"></div>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <button class="btn sbd-btn-primary flex-grow-1" type="button" data-role="copy">Copy message</button>
+              <button class="btn sbd-btn-subtle" type="button" data-role="download">Download TXT</button>
+            </div>
+            <p class="sbd-status mt-2 mb-0" data-role="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sbd-panel mt-4">
+      <div class="sbd-panel-heading mb-3">
+        <div><span class="sbd-step">03</span><h2>Estimate your SMS cost</h2><p>Calculate the estimated charge for the current message using published sms.bd package rates.</p></div>
+        <a class="sbd-text-link" href="https://sms.bd/Pricing/" target="_blank" rel="noopener noreferrer">View pricing ↗</a>
+      </div>
+      <div class="row g-3 align-items-end">
+        <div class="col-md-4">
+          <label class="form-label" for="sbd-gen-package">SMS package</label>
+          <select class="form-select" id="sbd-gen-package" data-role="package">
+            <option value="basic">Basic · ৳1,500</option><option value="standard">Standard · ৳10,000</option><option value="business">Business · ৳22,000</option><option value="enterprise">Enterprise · ৳50,000</option><option value="platinum">Platinum · ৳90,000</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label" for="sbd-gen-type">SMS type</label>
+          <select class="form-select" id="sbd-gen-type" data-role="sms-type"><option value="regular">Regular SMS (Non-Masking)</option><option value="branded">Branded SMS (Masking)</option></select>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label" for="sbd-gen-recipients">Number of recipients</label>
+          <input type="number" class="form-control" id="sbd-gen-recipients" data-role="recipients" min="1" max="10000000" step="1" value="100" inputmode="numeric">
+        </div>
+      </div>
+      <div class="sbd-cost-summary mt-3">
+        <div><small>Rate per segment</small><strong data-role="rate">৳0.40</strong></div>
+        <div><small>Total billable segments</small><strong data-role="billable">0</strong></div>
+        <div><small>Estimated cost</small><strong class="sbd-cost-total" data-role="cost">৳0.00</strong></div>
+      </div>
+      <p class="sbd-muted mt-3 mb-0 small" data-role="cost-note">Generate a message to estimate its cost. Rates are based on published pricing reviewed December 22, 2026; final billing and package eligibility are determined by sms.bd. This estimate is not a recharge quotation.</p>
+    </div>
+    <div class="sbd-note mt-4">
+      <div><strong>Ready to send your SMS?</strong><p class="mb-0">Create an sms.bd account, test your message and submit campaign content for approval when required.</p></div>
+      <a class="btn sbd-btn-primary" href="https://sms.bd/signup/">Get started with sms.bd</a>
+    </div>
+    <p class="sbd-muted small mt-3 mb-0">This tool uses templates and rule-based calculations, not an AI model. It generates drafts only; it does not send messages or guarantee content approval, delivery or exact billing. All form processing stays in your browser.</p>
+    <noscript><p class="sbd-policy mt-3">Enable JavaScript to generate and analyze SMS drafts.</p></noscript>
+  </div>
+</section>
