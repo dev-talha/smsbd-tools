@@ -102,6 +102,7 @@
 .sbd-tools.sbd-suite .sbd-tip-icon:hover,.sbd-tools.sbd-suite .sbd-tip-icon:focus-visible{border-color:#0948b3;color:#0948b3;background:#eef4ff;outline:none}
 .sbd-tools.sbd-suite .sbd-tip-box{position:absolute;left:0;bottom:calc(100% + 6px);width:220px;max-width:calc(100vw - 96px);padding:7px 10px;border-radius:8px;background:#0f172a;color:#fff;font-size:11px;line-height:1.4;font-weight:400;box-shadow:0 8px 20px #0f172a2e;opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .15s,transform .15s;z-index:10;pointer-events:none}
 .sbd-tools.sbd-suite .sbd-tip-box-lg{width:295px;max-width:calc(100vw - 96px);padding:9px 12px}
+.sbd-tools.sbd-suite .sbd-tip-box-right{left:auto;right:0}
 .sbd-tools.sbd-suite .sbd-tip-list{margin:0;padding-left:14px}
 .sbd-tools.sbd-suite .sbd-tip-list li+li{margin-top:4px}
 .sbd-tools.sbd-suite .sbd-tip-wrap:hover .sbd-tip-box,.sbd-tools.sbd-suite .sbd-tip-icon:focus-visible+.sbd-tip-box{opacity:1;visibility:visible;transform:translateY(0)}
